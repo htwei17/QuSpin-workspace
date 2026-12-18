@@ -1,9 +1,12 @@
 [submodule "QuSpin-Extensions"]
 	path = QuSpin-Extensions
-	url = https://github.com/QuSpin/QuSpin-Extensions.git
+	url = https://github.com/htwei17/QuSpin-Extensions.git
+	branch = darwin-omp
 [submodule "parallel-sparse-tools"]
 	path = parallel-sparse-tools
-	url = https://github.com/QuSpin/parallel-sparse-tools.git
+	url = https://github.com/htwei17/parallel-sparse-tools.git
+	branch = darwin-omp
 [submodule "QuSpin"]
 	path = QuSpin
-	url = https://github.com/QuSpin/QuSpin.git
+	url = https://github.com/htwei17/QuSpin.git
+	branch = local-config
